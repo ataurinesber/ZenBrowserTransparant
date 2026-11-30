@@ -1,0 +1,14 @@
+/* Zen Browser: see-through page backgrounds, with a per-site opt-out.
+   Pages get a transparent main background, so Zen's (transparent) window shows through.
+   Elements that have their own background color stay opaque.
+   Sites switched off with the "Zen Browser: page transparency toggle" userscript get the
+   .zen-opaque class and keep a normal background. */
+html:not(.zen-opaque), html:not(.zen-opaque) body {
+  background: transparent !important;
+}
+
+/* Opaque site: browser default background if the site does not set one
+   (not !important, so the site's own background still wins). */
+html.zen-opaque {
+  background-color: Canvas;
+}
