@@ -1,5 +1,7 @@
 # ZenBrowserTransparant
 
+🇬🇧 **English** · 🇫🇷 [Français](README.fr.md)
+
 See-through web pages in [Zen Browser](https://zen-browser.app/), with a **one-click switch per site** for the sites that look broken without a background.
 
 - A small **◐ button** at the bottom-left of every page. Click it to make the current site opaque, click **■** to make it see-through again.
