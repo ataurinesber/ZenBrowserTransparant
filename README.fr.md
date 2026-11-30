@@ -21,7 +21,7 @@ Deux morceaux :
 
 ## Installation
 
-Testé sous Linux (Hyprland) avec Zen 1.24.
+Testé sous Linux (Hyprland) avec Zen 1.24. Windows : voir plus bas (non testé).
 
 ### 1. Activer la transparence dans Zen
 
@@ -29,11 +29,22 @@ Ouvre `about:config` et passe ces réglages à `true` :
 
 | Réglage | À quoi il sert |
 |---|---|
-| `toolkit.legacyUserProfileCustomizations.stylesheets` | permet à Zen de charger `userContent.css` |
-| `browser.tabs.allow_transparent_browser` | permet aux pages web d'être transparentes |
-| `zen.widget.linux.transparency` | fenêtre transparente sous Linux |
+| `toolkit.legacyUserProfileCustomizations.stylesheets` | permet à Zen de charger `userContent.css` (tous systèmes) |
+| `browser.tabs.allow_transparent_browser` | permet aux pages web d'être transparentes (tous systèmes) |
+| `zen.widget.linux.transparency` | fenêtre transparente, **Linux uniquement** |
 
 Sous Linux, ton gestionnaire de fenêtres doit gérer la transparence (Hyprland, KDE, GNOME…).
+
+#### Windows (non testé)
+
+Le script et `userContent.css` ne sont que du JavaScript et du CSS : ils marchent de la même façon sous Windows. Ce qui change, c'est de rendre **la fenêtre de Zen elle-même** transparente. Sinon, les pages transparentes n'affichent que la couleur de fond de Zen. Sous **Windows 11**, ça passe par l'effet Mica :
+
+- active les deux réglages « tous systèmes » du tableau ci-dessus ;
+- passe `widget.windows.mica` à `true` : c'est le réglage de Firefox pour Mica ;
+- si ta version de Zen l'a, passe `zen.theme.acrylic-elements` à `true` ;
+- si la fenêtre reste opaque, certains ajoutent une règle pour `zen` dans l'outil [MicaForEveryone](https://github.com/MicaForEveryone/MicaForEveryone), qui n'est pas lié à Zen.
+
+Ces noms de réglages changent d'une version de Zen à l'autre et ne sont pas documentés officiellement : vérifie-les dans ton `about:config`. Windows 10 n'a pas Mica, donc la transparence y sera faible ou absente. Si tu arrives à le faire marcher sous Windows, une issue ou une PR avec les réglages exacts est bienvenue.
 
 ### 2. Ajouter `userContent.css`
 

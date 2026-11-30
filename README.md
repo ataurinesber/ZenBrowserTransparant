@@ -21,7 +21,7 @@ Two parts:
 
 ## Install
 
-Tested on Linux (Hyprland) with Zen 1.24.
+Tested on Linux (Hyprland) with Zen 1.24. Windows: see below (untested).
 
 ### 1. Enable transparency in Zen
 
@@ -29,11 +29,22 @@ Open `about:config` and set these to `true`:
 
 | Preference | Why |
 |---|---|
-| `toolkit.legacyUserProfileCustomizations.stylesheets` | lets Zen load `userContent.css` |
-| `browser.tabs.allow_transparent_browser` | lets web content be transparent |
-| `zen.widget.linux.transparency` | transparent window on Linux |
+| `toolkit.legacyUserProfileCustomizations.stylesheets` | lets Zen load `userContent.css` (all systems) |
+| `browser.tabs.allow_transparent_browser` | lets web content be transparent (all systems) |
+| `zen.widget.linux.transparency` | transparent window, **Linux only** |
 
 On Linux, your window manager or compositor must support transparency (Hyprland, KDE, GNOME, …).
+
+#### Windows (untested)
+
+The userscript and `userContent.css` are plain JavaScript and CSS, so they behave the same on Windows. What differs is getting **Zen's window itself** to be see-through, otherwise transparent pages only show Zen's background color. On **Windows 11** this uses the Mica backdrop:
+
+- set the two "all systems" preferences above;
+- set `widget.windows.mica` to `true`, Firefox's Mica switch;
+- if your Zen version has it, set `zen.theme.acrylic-elements` to `true`;
+- if the window is still opaque, some users add a rule for `zen` in the third-party tool [MicaForEveryone](https://github.com/MicaForEveryone/MicaForEveryone).
+
+These preference names change between Zen versions and are not officially documented. Check them in your `about:config`. Windows 10 has no Mica, so little or no transparency is expected. If you get it working on Windows, an issue or PR with the exact settings is welcome.
 
 ### 2. Add `userContent.css`
 
