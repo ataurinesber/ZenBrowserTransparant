@@ -98,4 +98,4 @@ node test/test.js
 
 ## Licence
 
-[MIT](LICENSE)
+Ce projet est open source, sous licence [MIT](LICENSE). Tu peux le copier, le modifier, le forker ou l'intégrer à tes propres dotfiles ou mods, sans demander la permission.

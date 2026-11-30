@@ -96,4 +96,4 @@ node test/test.js
 
 ## License
 
-[MIT](LICENSE)
+This project is open source under the [MIT](LICENSE) license. Copy it, modify it, fork it, ship it in your own dotfiles or mods: no need to ask.
